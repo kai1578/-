@@ -493,6 +493,15 @@
       "desc": "公网·媒体剪辑",
       "category": "NAS",
       "favicon": ""
+    },
+    {
+      "name": "自动签到",
+      "url": "https://106.74.25.66:8788/",
+      "desc": "WorkBuddy2API 面板（自动签到）",
+      "category": "AI",
+      "emoji": "⏰",
+      "emojiBg": "#FEF3C7",
+      "emojiColor": "#D97706"
     }
   ]
 }

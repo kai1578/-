@@ -598,6 +598,13 @@
       "emoji": "📝",
       "emojiBg": "#FEF2F2",
       "emojiColor": "#DC2626"
+    },
+    {
+      "name": "Hermes Agent",
+      "url": "http://192.168.10.9:9119/",
+      "desc": "自进化 AI 代理 · Web 管理面板",
+      "category": "NAS",
+      "emoji": "☤"
     }
   ]
 }

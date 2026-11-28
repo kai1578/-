@@ -14,12 +14,14 @@
     "AI",
     "视频网站",
     "搜索网站",
-    "服务器"
+    "服务器",
+    "2API 网关"
   ],
   "categoryOrder": [
     "搜索网站",
     "购物网站",
     "AI",
+    "2API 网关",
     "视频网站",
     "开发资源",
     "常用工具",
@@ -27,10 +29,11 @@
     "学习教育",
     "效率工具",
     "NAS",
+    "服务器",
     "机械设计资料",
     "网盘",
-    "3",
-    "自定义"
+    "自定义",
+    "3"
   ],
   "sites": [
     {
@@ -439,11 +442,14 @@
       "favicon": "icons/console_cucloud_cn.png"
     },
     {
-      "name": "106.74.25.66",
-      "url": "https://106.74.25.66:42396/config/common",
-      "desc": "",
-      "category": "AI",
-      "favicon": ""
+      "name": "宝塔面板",
+      "url": "https://106.74.25.66:42396/login",
+      "desc": "服务器管理 / nginx / Docker",
+      "category": "服务器",
+      "favicon": "",
+      "emoji": "🛡️",
+      "emojiBg": "#FEF2F2",
+      "emojiColor": "#DC2626"
     },
     {
       "name": "飞牛 NAS",
@@ -495,13 +501,76 @@
       "favicon": ""
     },
     {
-      "name": "自动签到",
+      "name": "WorkBuddy2API 面板",
       "url": "https://106.74.25.66:8788/",
-      "desc": "WorkBuddy2API 面板（自动签到）",
-      "category": "AI",
-      "emoji": "⏰",
-      "emojiBg": "#FEF3C7",
-      "emojiColor": "#D97706"
+      "desc": "wb-hub 控制台 · 账号池/自动签到",
+      "category": "2API 网关",
+      "emoji": "⚡",
+      "emojiBg": "#EFF6FF",
+      "emojiColor": "#2563EB"
+    },
+    {
+      "name": "Agent2API",
+      "url": "https://106.74.25.66:3065/",
+      "desc": "Agent token 池路由网关",
+      "category": "2API 网关",
+      "emoji": "🔀",
+      "emojiBg": "#F0FDF4",
+      "emojiColor": "#16A34A"
+    },
+    {
+      "name": "青龙面板",
+      "url": "https://106.74.25.66:5700/",
+      "desc": "定时任务 · 签到 / NAS 日报",
+      "category": "服务器",
+      "emoji": "🐉",
+      "emojiBg": "#F0FDFA",
+      "emojiColor": "#0D9488"
+    },
+    {
+      "name": "思源笔记",
+      "url": "https://106.74.25.66:6806/",
+      "desc": "主资料库 / 记忆库",
+      "category": "服务器",
+      "emoji": "📚",
+      "emojiBg": "#FFFBEB",
+      "emojiColor": "#B45309"
+    },
+    {
+      "name": "MiniMax Code 2API",
+      "url": "https://106.74.25.66:7864/panel/",
+      "desc": "设备授权 · 签到领积分 · 双协议",
+      "category": "2API 网关",
+      "emoji": "🌀",
+      "emojiBg": "#ECFEFF",
+      "emojiColor": "#0891B2"
+    },
+    {
+      "name": "Trae2API 面板",
+      "url": "https://106.74.25.66:8791/",
+      "desc": "Trae 双区账号池 · 20 模型",
+      "category": "2API 网关",
+      "emoji": "🧠",
+      "emojiBg": "#F5F3FF",
+      "emojiColor": "#7C3AED"
+    },
+    {
+      "name": "Loomy 2API",
+      "url": "https://106.74.25.66:17890/",
+      "desc": "讯飞星火 Loomy · 视觉/生图",
+      "category": "2API 网关",
+      "emoji": "✨",
+      "emojiBg": "#FFF7ED",
+      "emojiColor": "#EA580C"
+    },
+    {
+      "name": "Muse 2API",
+      "url": "https://106.74.25.66:18610/",
+      "desc": "muse.ai · 对话/生图/生视频",
+      "category": "2API 网关",
+      "emoji": "🎬",
+      "emojiBg": "#FDF2F8",
+      "emojiColor": "#DB2777"
     }
   ]
 }

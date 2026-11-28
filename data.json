@@ -562,6 +562,60 @@
       "emoji": "🎬",
       "emojiBg": "#FDF2F8",
       "emojiColor": "#DB2777"
+    },
+    {
+      "name": "飞牛 NAS 面板（内网）",
+      "url": "http://192.168.10.9:2206/",
+      "desc": "飞牛 fnOS 管理面板 · 仅局域网",
+      "category": "NAS",
+      "emoji": "🖥️",
+      "emojiBg": "#EFF6FF",
+      "emojiColor": "#2563EB"
+    },
+    {
+      "name": "AList（内网）",
+      "url": "http://192.168.10.9:5244/",
+      "desc": "网盘聚合 · 仅局域网",
+      "category": "NAS",
+      "emoji": "📁",
+      "emojiBg": "#FEF3C7",
+      "emojiColor": "#D97706"
+    },
+    {
+      "name": "qBittorrent（内网）",
+      "url": "http://192.168.10.9:8085/",
+      "desc": "下载器 · 仅局域网",
+      "category": "NAS",
+      "emoji": "🧲",
+      "emojiBg": "#DCFCE7",
+      "emojiColor": "#16A34A"
+    },
+    {
+      "name": "摆线盘解码器（内网）",
+      "url": "http://192.168.10.9:3035/",
+      "desc": "授权密钥生成器 · 仅局域网",
+      "category": "NAS",
+      "emoji": "🔧",
+      "emojiBg": "#F3E8FF",
+      "emojiColor": "#9333EA"
+    },
+    {
+      "name": "云微面板（内网）",
+      "url": "http://192.168.10.9:36080/",
+      "desc": "woc-panel 管理台 · 仅局域网",
+      "category": "NAS",
+      "emoji": "☁️",
+      "emojiBg": "#F0FDF4",
+      "emojiColor": "#16A34A"
+    },
+    {
+      "name": "思源笔记（内网）",
+      "url": "http://192.168.10.9:6806/",
+      "desc": "主知识库 · 仅局域网",
+      "category": "服务器",
+      "emoji": "📝",
+      "emojiBg": "#FEF2F2",
+      "emojiColor": "#DC2626"
     }
   ]
 }

@@ -529,7 +529,7 @@
     },
     {
       "name": "MiniMax Code 2API",
-      "url": "http://192.168.10.9:7864/",
+      "url": "http://192.168.10.9:7864/panel/",
       "desc": "设备授权 · 签到领积分 · 双协议 · 仅局域网",
       "category": "2API 网关",
       "emoji": "🌀",

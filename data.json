@@ -555,15 +555,6 @@
       "emojiColor": "#EA580C"
     },
     {
-      "name": "Muse 2API",
-      "url": "http://192.168.10.9:18610/",
-      "desc": "muse.ai · 对话/生图/生视频 · 仅局域网",
-      "category": "2API 网关",
-      "emoji": "🎬",
-      "emojiBg": "#FDF2F8",
-      "emojiColor": "#DB2777"
-    },
-    {
       "name": "飞牛 NAS 面板（内网）",
       "url": "http://192.168.10.9:2206/",
       "desc": "飞牛 fnOS 管理面板 · 仅局域网",

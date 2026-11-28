@@ -546,15 +546,6 @@
       "emojiColor": "#7C3AED"
     },
     {
-      "name": "Loomy 2API",
-      "url": "http://192.168.10.9:17890/",
-      "desc": "讯飞星火 Loomy · 视觉/生图 · 仅局域网",
-      "category": "2API 网关",
-      "emoji": "✨",
-      "emojiBg": "#FFF7ED",
-      "emojiColor": "#EA580C"
-    },
-    {
       "name": "飞牛 NAS 面板（内网）",
       "url": "http://192.168.10.9:2206/",
       "desc": "飞牛 fnOS 管理面板 · 仅局域网",

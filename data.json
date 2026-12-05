@@ -598,6 +598,13 @@
       "emoji": "📝",
       "emojiBg": "#FEF2F2",
       "emojiColor": "#DC2626"
+    },
+    {
+      "name": "Loomy2API 面板",
+      "url": "http://192.168.10.9:17890/",
+      "desc": "Loomy 逆向网关 · 模型聚合面板",
+      "category": "2API 网关",
+      "emoji": "🌙"
     }
   ]
 }

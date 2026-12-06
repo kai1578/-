@@ -614,6 +614,13 @@
       "category": "服务器",
       "emoji": "🐟",
       "favicon": "icons/106_74_25_66.png"
+    },
+    {
+      "name": "免费游戏",
+      "url": "https://laoquzhang.com/",
+      "desc": "",
+      "category": "服务器",
+      "favicon": ""
     }
   ]
 }

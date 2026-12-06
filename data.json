@@ -619,8 +619,8 @@
       "name": "免费游戏",
       "url": "https://laoquzhang.com/",
       "desc": "",
-      "category": "服务器",
-      "favicon": ""
+      "category": "免费游戏",
+      "favicon": "icons/laoquzhang_com.png"
     }
   ]
 }

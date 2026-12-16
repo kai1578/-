@@ -34,7 +34,8 @@
     "机械设计资料",
     "网盘",
     "自定义",
-    "3"
+    "3",
+    "免费游戏"
   ],
   "sites": [
     {
@@ -621,6 +622,13 @@
       "desc": "",
       "category": "免费游戏",
       "favicon": "icons/laoquzhang_com.png"
+    },
+    {
+      "name": "Loomy2API 面板（公网）",
+      "url": "https://106.74.25.66:17890/",
+      "desc": "Loomy 逆向网关 · 公网入口（面板 Basic Auth，API 走 Key）",
+      "category": "2API 网关",
+      "emoji": "🌙"
     }
   ]
 }

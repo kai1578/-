@@ -602,14 +602,6 @@
       "emojiColor": "#DC2626"
     },
     {
-      "name": "咸鱼自动发货",
-      "url": "http://106.74.25.66:9000/",
-      "desc": "闲鱼自动发货后台 · 云服务器",
-      "category": "服务器",
-      "emoji": "🐟",
-      "favicon": "icons/106_74_25_66.png"
-    },
-    {
       "name": "免费游戏",
       "url": "https://laoquzhang.com/",
       "desc": "",
